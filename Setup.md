@@ -26,6 +26,19 @@ In the UI, paste in https://github.com/dappls/No-Account-Minecraft.git then pres
 
 <img width="1237" height="844" alt="Screenshot 2025-12-04 at 11 46 29 AM" src="https://github.com/user-attachments/assets/4622ae5d-e7b4-4a3f-a9dc-31eb2d393ce3" />
 
+Press the hammer icon, then wait until you see the 'BUILD SUCCESSFUL' text. This may take a while
+
+<img width="1440" height="900" alt="Screenshot 2025-12-04 at 11 53 34 AM" src="https://github.com/user-attachments/assets/55c27d98-9d4c-416e-9604-45b40a8dc484" />
+
+
+Press the elephant icon, then open the 'fabric' folder
+
+<img width="1435" height="614" alt="Screenshot 2025-12-04 at 11 56 23 AM" src="https://github.com/user-attachments/assets/2b7a5ebf-c8ab-4d5e-b01c-c19815ff7bd5" />
+
+
+Finally, scroll down and double tap the 'runClient' task
+
+<img width="1440" height="578" alt="Screenshot 2025-12-04 at 11 57 26 AM" src="https://github.com/user-attachments/assets/6eeb8177-4435-4e59-86dc-0827cb6112b6" />
 
 
 
