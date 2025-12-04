@@ -11,6 +11,9 @@
 <img width="567" height="25" alt="Screenshot 2025-12-04 at 11 42 24 AM" src="https://github.com/user-attachments/assets/07a883fc-8fc7-4419-858f-6910d91a5512" />
 
 
+**Download this file https://drive.google.com/file/d/1m_rfm82Mxe5mbf_rNojZm2cwn9ufSpwt/view?usp=sharing and open it to install git**
+
+
 **Navigate to your 'Downloads' folder and open the app. Right click on icon, then press 'Show Package Contents'**
 
 <img width="659" height="677" alt="Screenshot 2025-12-04 at 11 31 44 AM" src="https://github.com/user-attachments/assets/40a20594-cbda-4e32-b198-63996d8edbf0" />
