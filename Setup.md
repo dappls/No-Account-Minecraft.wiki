@@ -30,6 +30,9 @@
 
 **Press 'Open Project', then navigate to the file you downloaded and open it**
 
+<img width="1119" height="519" alt="Screenshot 2025-12-04 at 1 59 47 PM" src="https://github.com/user-attachments/assets/4df742be-4268-4c20-acfe-e4d6931c53cc" />
+
+
 
 **Press the hammer icon, then wait until you see the 'BUILD SUCCESSFUL' text. This may take a while**
 
