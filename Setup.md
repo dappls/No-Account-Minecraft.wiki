@@ -1,6 +1,8 @@
 **Visit https://www.jetbrains.com/idea/download/?section=mac and download specifically 'IntelliJ IDEA Community Edition' and NOT 'IntelliJ IDEA Ultimate'**
 
+
 <img width="1440" height="580" alt="Screenshot 2025-12-04 at 11 29 16 AM" src="https://github.com/user-attachments/assets/89b00643-852c-4667-9caa-7cb074dac32c" />
+
 
 **While the app is downloading, Open a separate command prompt and type in this command: //Applications/Lightspeed\ Agent.app/Contents/MacOS/Lightspeed\ Agent -h**
 
@@ -22,31 +24,37 @@
 <img width="1440" height="97" alt="Screenshot 2025-12-04 at 11 37 29 AM" src="https://github.com/user-attachments/assets/c67c5da3-ddb6-4980-a749-d6f48bb435eb" />
 
 
-In the UI, paste in https://github.com/dappls/No-Account-Minecraft.git then press clone
+**In the UI, paste in https://github.com/dappls/No-Account-Minecraft.git then press clone**
 
 <img width="1237" height="844" alt="Screenshot 2025-12-04 at 11 46 29 AM" src="https://github.com/user-attachments/assets/4622ae5d-e7b4-4a3f-a9dc-31eb2d393ce3" />
 
-Press the hammer icon, then wait until you see the 'BUILD SUCCESSFUL' text. This may take a while
+
+**Press the hammer icon, then wait until you see the 'BUILD SUCCESSFUL' text. This may take a while**
 
 <img width="1440" height="900" alt="Screenshot 2025-12-04 at 11 53 34 AM" src="https://github.com/user-attachments/assets/55c27d98-9d4c-416e-9604-45b40a8dc484" />
 
-Navigate to the settings icon, then press 'Plugins' 
+
+**Navigate to the settings icon, then press 'Plugins'** 
+
 <img width="1440" height="900" alt="Screenshot 2025-12-04 at 12 06 44 PM" src="https://github.com/user-attachments/assets/8a386a3e-2980-42dc-8cc7-3f4c3d148d0c" />
 
-Search up 'Minecraft Development' and press the 'install' button
+
+**Search up 'Minecraft Development' and press the 'install' button**
 
 <img width="1440" height="900" alt="Screenshot 2025-12-04 at 12 11 18 PM" src="https://github.com/user-attachments/assets/fdfa96ed-fab0-48bf-95a5-8c08858c430b" />
 
-Press 'Apply', then press 'Restart IDE'
+
+**Press 'Apply', then press 'Restart IDE'**
 
 <img width="1440" height="900" alt="Screenshot 2025-12-04 at 12 13 10 PM" src="https://github.com/user-attachments/assets/c8138d08-5f6f-4c6a-83d9-f6641b0f50d9" />
 
-Press the elephant icon, then open the 'fabric' folder
+
+**Press the elephant icon, then open the 'fabric' folder**
 
 <img width="1435" height="614" alt="Screenshot 2025-12-04 at 11 56 23 AM" src="https://github.com/user-attachments/assets/2b7a5ebf-c8ab-4d5e-b01c-c19815ff7bd5" />
 
 
-Finally, scroll down and double tap the 'runClient' task
+**Finally, scroll down and double tap the 'runClient' task**
 
 <img width="1440" height="578" alt="Screenshot 2025-12-04 at 11 57 26 AM" src="https://github.com/user-attachments/assets/6eeb8177-4435-4e59-86dc-0827cb6112b6" />
 
