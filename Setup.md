@@ -11,9 +11,6 @@
 <img width="567" height="25" alt="Screenshot 2025-12-04 at 11 42 24 AM" src="https://github.com/user-attachments/assets/07a883fc-8fc7-4419-858f-6910d91a5512" />
 
 
-**Download this file https://drive.google.com/file/d/1m_rfm82Mxe5mbf_rNojZm2cwn9ufSpwt/view?usp=sharing and open it to install git**
-
-
 **Navigate to your 'Downloads' folder and open the app. Right click on icon, then press 'Show Package Contents'**
 
 <img width="659" height="677" alt="Screenshot 2025-12-04 at 11 31 44 AM" src="https://github.com/user-attachments/assets/40a20594-cbda-4e32-b198-63996d8edbf0" />
@@ -24,14 +21,14 @@
 <img width="529" height="484" alt="Screenshot 2025-12-04 at 11 34 01 AM" src="https://github.com/user-attachments/assets/6beac670-faf5-45a2-bc68-68add56f78e7" />
 
 
-**To continue, press the 'Clone Repository' button**
+**Click on the '<> Code' page on this github repository, then press the '<> Code' button and download the .zip**
 
-<img width="1440" height="97" alt="Screenshot 2025-12-04 at 11 37 29 AM" src="https://github.com/user-attachments/assets/c67c5da3-ddb6-4980-a749-d6f48bb435eb" />
+<img width="1287" height="676" alt="Screenshot 2025-12-04 at 1 54 42 PM" src="https://github.com/user-attachments/assets/354c4ffe-a68a-4b12-b48a-db4e35fd2fff" />
+
+**Extract the files, then go back to IntelliJ**
 
 
-**In the UI, paste in https://github.com/dappls/No-Account-Minecraft.git then press clone**
-
-<img width="1237" height="844" alt="Screenshot 2025-12-04 at 11 46 29 AM" src="https://github.com/user-attachments/assets/4622ae5d-e7b4-4a3f-a9dc-31eb2d393ce3" />
+**Press 'Open Project', then navigate to the file you downloaded and open it**
 
 
 **Press the hammer icon, then wait until you see the 'BUILD SUCCESSFUL' text. This may take a while**
