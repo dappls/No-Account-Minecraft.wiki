@@ -50,6 +50,7 @@
 
 
 **Press 'Apply', then press 'Restart IDE'**
+
 **Again, press the hammer icon, then wait until you see the 'BUILD SUCCESSFUL' text.**
 
 <img width="1440" height="900" alt="Screenshot 2025-12-04 at 12 13 10 PM" src="https://github.com/user-attachments/assets/c8138d08-5f6f-4c6a-83d9-f6641b0f50d9" />
