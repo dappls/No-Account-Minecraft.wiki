@@ -22,7 +22,7 @@
 <img width="1440" height="97" alt="Screenshot 2025-12-04 at 11 37 29 AM" src="https://github.com/user-attachments/assets/c67c5da3-ddb6-4980-a749-d6f48bb435eb" />
 
 
-In the UI, paste in https://github.com/dappls/No-Account-Minecraft.git
+In the UI, paste in https://github.com/dappls/No-Account-Minecraft.git then press clone
 
 <img width="1237" height="844" alt="Screenshot 2025-12-04 at 11 46 29 AM" src="https://github.com/user-attachments/assets/4622ae5d-e7b4-4a3f-a9dc-31eb2d393ce3" />
 
