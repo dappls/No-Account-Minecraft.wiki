@@ -1,0 +1,26 @@
+**Visit https://www.jetbrains.com/idea/download/?section=mac and download specifically 'IntelliJ IDEA Community Edition' and NOT 'IntelliJ IDEA Ultimate'**
+
+<img width="1440" height="580" alt="Screenshot 2025-12-04 at 11 29 16 AM" src="https://github.com/user-attachments/assets/89b00643-852c-4667-9caa-7cb074dac32c" />
+
+**While the app is downloading, Open a separate command prompt and type in this command: //Applications/Lightspeed\ Agent.app/Contents/MacOS/Lightspeed\ Agent -h**
+
+<img width="567" height="25" alt="Screenshot 2025-12-04 at 11 42 24 AM" src="https://github.com/user-attachments/assets/07a883fc-8fc7-4419-858f-6910d91a5512" />
+
+
+**Navigate to your 'Downloads' folder and open the app. Right click on icon, then press 'Show Package Contents'**
+
+<img width="659" height="677" alt="Screenshot 2025-12-04 at 11 31 44 AM" src="https://github.com/user-attachments/assets/40a20594-cbda-4e32-b198-63996d8edbf0" />
+
+
+**Open the 'Contents' folder, then open the 'MacOS' folder and double click the file. This will open IntelliJ.**
+
+<img width="529" height="484" alt="Screenshot 2025-12-04 at 11 34 01 AM" src="https://github.com/user-attachments/assets/6beac670-faf5-45a2-bc68-68add56f78e7" />
+
+
+**To continue, press the 'Clone Repository' button**
+
+<img width="1440" height="97" alt="Screenshot 2025-12-04 at 11 37 29 AM" src="https://github.com/user-attachments/assets/c67c5da3-ddb6-4980-a749-d6f48bb435eb" />
+
+
+
+
