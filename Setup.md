@@ -4,8 +4,7 @@
 <img width="1440" height="580" alt="Screenshot 2025-12-04 at 11 29 16 AM" src="https://github.com/user-attachments/assets/89b00643-852c-4667-9caa-7cb074dac32c" />
 
 
-**While the app is downloading, Open a separate command prompt and type in this command: //Applications/Lightspeed\ Agent.app/Contents/MacOS/Lightspeed\ Agent -h**
-
+**While the app is downloading, Open a separate command prompt and type in this command: 
 <img width="567" height="25" alt="Screenshot 2025-12-04 at 11 42 24 AM" src="https://github.com/user-attachments/assets/07a883fc-8fc7-4419-858f-6910d91a5512" />
 
 
