@@ -26,12 +26,12 @@ In the UI, paste in https://github.com/dappls/No-Account-Minecraft.git then pres
 
 <img width="1237" height="844" alt="Screenshot 2025-12-04 at 11 46 29 AM" src="https://github.com/user-attachments/assets/4622ae5d-e7b4-4a3f-a9dc-31eb2d393ce3" />
 
-Navigate to the settings icon, then press 'Plugins' 
-<img width="1440" height="900" alt="Screenshot 2025-12-04 at 12 06 44 PM" src="https://github.com/user-attachments/assets/8a386a3e-2980-42dc-8cc7-3f4c3d148d0c" />
-
 Press the hammer icon, then wait until you see the 'BUILD SUCCESSFUL' text. This may take a while
 
 <img width="1440" height="900" alt="Screenshot 2025-12-04 at 11 53 34 AM" src="https://github.com/user-attachments/assets/55c27d98-9d4c-416e-9604-45b40a8dc484" />
+
+Navigate to the settings icon, then press 'Plugins' 
+<img width="1440" height="900" alt="Screenshot 2025-12-04 at 12 06 44 PM" src="https://github.com/user-attachments/assets/8a386a3e-2980-42dc-8cc7-3f4c3d148d0c" />
 
 Search up 'Minecraft Development' and press the 'install' button
 
