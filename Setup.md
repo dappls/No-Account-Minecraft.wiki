@@ -29,6 +29,10 @@ In the UI, paste in https://github.com/dappls/No-Account-Minecraft.git then pres
 Navigate to the settings icon, then press 'Plugins' 
 <img width="1440" height="900" alt="Screenshot 2025-12-04 at 12 06 44 PM" src="https://github.com/user-attachments/assets/8a386a3e-2980-42dc-8cc7-3f4c3d148d0c" />
 
+Press the hammer icon, then wait until you see the 'BUILD SUCCESSFUL' text. This may take a while
+
+<img width="1440" height="900" alt="Screenshot 2025-12-04 at 11 53 34 AM" src="https://github.com/user-attachments/assets/55c27d98-9d4c-416e-9604-45b40a8dc484" />
+
 Search up 'Minecraft Development' and press the 'install' button
 
 <img width="1440" height="900" alt="Screenshot 2025-12-04 at 12 11 18 PM" src="https://github.com/user-attachments/assets/fdfa96ed-fab0-48bf-95a5-8c08858c430b" />
@@ -36,12 +40,6 @@ Search up 'Minecraft Development' and press the 'install' button
 Press 'Apply', then press 'Restart IDE'
 
 <img width="1440" height="900" alt="Screenshot 2025-12-04 at 12 13 10 PM" src="https://github.com/user-attachments/assets/c8138d08-5f6f-4c6a-83d9-f6641b0f50d9" />
-
-
-Press the hammer icon, then wait until you see the 'BUILD SUCCESSFUL' text. This may take a while
-
-<img width="1440" height="900" alt="Screenshot 2025-12-04 at 11 53 34 AM" src="https://github.com/user-attachments/assets/55c27d98-9d4c-416e-9604-45b40a8dc484" />
-
 
 Press the elephant icon, then open the 'fabric' folder
 
