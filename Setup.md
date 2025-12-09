@@ -1,4 +1,4 @@
-**Visit https://www.jetbrains.com/idea/download/?section=mac and download specifically 'IntelliJ IDEA Community Edition' and NOT 'IntelliJ IDEA Ultimate'. Do not close the tab until the download is complete**
+**Visit https://www.jetbrains.com/idea/download/?section=mac and download specifically 'IntelliJ IDEA'. Do not close the tab until the download is complete**
 
 
 <img width="1440" height="580" alt="Screenshot 2025-12-04 at 11 29 16 AM" src="https://github.com/user-attachments/assets/89b00643-852c-4667-9caa-7cb074dac32c" />
